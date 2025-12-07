@@ -81,25 +81,15 @@ chronos-laundry/
 ```
 
 
-## Frontend
-- Berjalan di browser
-- Menggunakan HTML + Bootstrap untuk UI
-- Menggunakan JavaScript untuk konsumsi API
-- Tidak menyimpan data sensitif
-- Admin login disimpan dengan JWT di LocalStorage
+#### Backend
+- **Language**: Go 1.25.4
+- **Framework**: Gin Web Framework
+- **Database**: MySQL with GORM ORM
+- **Authentication**: JWT (golang-jwt/jwt)
+- **Security**: bcrypt password hashing
 
-## Backend
-* Dibangun dengan Go
-* Menggunakan Gin untuk routing
-* Menyediakan endpoint:
-1. Admin login
-2. CRUD service price
-3. CRUD transaksi
-4. Public tracking
-
-## Database
-Menyimpan data:
-* Admin
-* Laundry service price
-* Transaksi
-* Status history
+#### Frontend
+- **Build Tool**: Vite 7.2.4
+- **Architecture**: Vanilla JavaScript (modular)
+- **Styling**: Custom CSS
+- **HTTP Client**: Fetch API
