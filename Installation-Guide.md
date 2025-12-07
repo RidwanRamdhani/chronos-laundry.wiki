@@ -69,11 +69,11 @@ go run cmd/seeder/service_price_seeder/service_prices.go
 - **Email**: `admin@chronos-laundry.com`
 - **Full Name**: System Administrator
 
-⚠️ **Important**: To use custom admin credentials, edit the seeder file at [`backend/cmd/seeder/admin_seeder/admin.go`](backend/cmd/seeder/admin_seeder/admin.go:28) before running the seeder. Modify the username, password, email, and full name values as needed.
+**Important**: To use custom admin credentials, edit the seeder file at [`backend/cmd/seeder/admin_seeder/admin.go`](backend/cmd/seeder/admin_seeder/admin.go:28) before running the seeder. Modify the username, password, email, and full name values as needed.
 
 **Service Price Categories:**
 
-💡 **Tip**: To customize service prices, edit the seeder file at [`backend/cmd/seeder/service_price_seeder/service_prices.go`](backend/cmd/seeder/service_price_seeder/service_prices.go:25) before running the seeder. You can modify prices, add new items, or change service types as needed.
+**Tip**: To customize service prices, edit the seeder file at [`backend/cmd/seeder/service_price_seeder/service_prices.go`](backend/cmd/seeder/service_price_seeder/service_prices.go:25) before running the seeder. You can modify prices, add new items, or change service types as needed.
 
 The service price seeder includes:
 - **Regular Service** (reguler)
@@ -93,10 +93,10 @@ The service price seeder includes:
 - Sprei (Bed Sheet)
 
 **Seeder Features:**
-- ✅ Prevents duplicate entries
-- ✅ Automatically checks existing data
-- ✅ Safe to run multiple times
-- ✅ Provides detailed logging
+- Prevents duplicate entries
+- Automatically checks existing data
+- Safe to run multiple times
+- Provides detailed logging
 
 #### 5. Frontend Setup
 
