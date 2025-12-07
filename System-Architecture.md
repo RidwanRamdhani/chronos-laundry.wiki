@@ -1,6 +1,6 @@
 Berikut merupakan cara komponen-komponen dalam aplikasi saling berinteraksi.
 
-Client[Frontend\n(HTML/JS/Vite)] -->|REST API| API[Go Backend\nGin Framework]
+Client[Frontend(HTML/JS/Vite)] -->|REST API| API[Go Backend(Gin Framework)]
 
 API --> DB[(Database)]
 
