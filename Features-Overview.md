@@ -19,7 +19,7 @@ Berikut ini merupakan daftar fitur utama aplikasi Chronos-Laundry
 ### Autentikasi Admin
 - Login menggunakan username & password
 
-### Costumer Tracking
+## Costumer Tracking
 Setelah pelanggan memasukkan kode transaksi, akan ditampilkan :
 - Status saat ini
 - Estimasi selesai
