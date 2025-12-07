@@ -80,7 +80,6 @@ chronos-laundry/
 └── README.md                  # This file
 ```
 
-
 #### Backend
 - **Language**: Go 1.25.4
 - **Framework**: Gin Web Framework
